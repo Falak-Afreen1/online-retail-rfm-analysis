@@ -2,6 +2,8 @@
 Customer segmentation using RFM analysis on the Online Retail II dataset with SQL Server, Python (pandas) and Power BI.
 ## Dashboard
 
+## Dashboard
+
 ### Business Overview: Customers
 ![Customer view](images/customer_view.png)
 
